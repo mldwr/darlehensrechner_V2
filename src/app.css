@@ -1,0 +1,67 @@
+:root {
+  --loan-bg: #f4f6f9;
+  --loan-panel: #fff;
+  --loan-ink: #182638;
+  --loan-muted: #4e6075;
+  --loan-border: #ccd5df;
+  --loan-control-border: #72849a;
+  --loan-accent: #174c7d;
+  --loan-tint: #eaf2fa;
+  --loan-error: #a12633;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --loan-bg: #101821;
+    --loan-panel: #192532;
+    --loan-ink: #f0f5fb;
+    --loan-muted: #b7c6d7;
+    --loan-border: #41546a;
+    --loan-control-border: #8196ae;
+    --loan-accent: #a8d4ff;
+    --loan-tint: #21394f;
+    --loan-error: #ffb3b9;
+    color-scheme: dark;
+  }
+}
+
+body {
+  background: var(--loan-bg);
+  color: var(--loan-ink);
+}
+
+.loan-app {
+  max-inline-size: 76rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 3vw, 2.5rem);
+}
+
+.loan-app :is(h1, h2, h3, label) {
+  color: var(--loan-ink);
+}
+
+.loan-app :is(h2, h3) {
+  margin: 0;
+}
+
+.loan-app h2 {
+  font-size: 1.2rem;
+}
+
+.loan-app :focus-visible {
+  outline: 2px solid var(--loan-accent);
+  outline-offset: 3px;
+}
+
+.loan-panel {
+  min-inline-size: 0;
+  padding: clamp(1rem, 2.4vw, 1.6rem);
+  background: var(--loan-panel);
+  border: 1px solid var(--loan-border);
+  border-radius: 0.75rem;
+}
+
+.loan-app .money {
+  font-variant-numeric: tabular-nums;
+}
